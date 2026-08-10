@@ -1,7 +1,9 @@
 
-# Privacy Policy
+# Privacy Policy (Draft)
 
 Effective Date: September 5, 2024
+
+> **Status and scope:** This is an unverified 2024 draft. No subsequent verification date is recorded. It must not be treated as a current or comprehensive description of DHK Consulting's practices without confirming those practices with the owner and, where appropriate, legal counsel.
 
 DHK Consulting, LLC (“we,” “us,” or “our”) is dedicated to creating applications that enhance and simplify everyday life. We are committed to ensuring that your privacy is respected and protected. This Privacy Policy outlines how we collect, use, and safeguard any personal information you may provide while using our applications. By using our applications, you agree to the terms outlined in this Privacy Policy.
 
@@ -9,17 +11,17 @@ DHK Consulting, LLC (“we,” “us,” or “our”) is dedicated to creating 
 
 We design our applications to require minimal personal information. However, in some cases, you may choose to provide us with information such as:
 
-	•	Contact information (e.g., email) for communication purposes.
-	•	Usage data to help improve the functionality of our applications.
-	•	Information you voluntarily provide while using the application features.
+- Contact information (e.g., email) for communication purposes.
+- Usage data to help improve the functionality of our applications.
+- Information you voluntarily provide while using application features.
 
 ## 2. How We Use Your Information
 
 Any information you provide to us is used exclusively to improve the functionality of our applications and to provide a better user experience. Specifically, we may use the information to:
 
-	•	Respond to your inquiries or support requests.
-	•	Improve or optimize the performance of the application.
-	•	Provide features that are personalized for your use.
+- Respond to your inquiries or support requests.
+- Improve or optimize application performance.
+- Provide features that are personalized for your use.
 
 ## 3. Data Storage
 
@@ -35,8 +37,8 @@ We respect your privacy and will never sell, rent, or trade any personal informa
 
 Our applications may use cookies, analytics tools, or other technologies to enhance user experience and monitor usage. These technologies may collect non-personally identifiable information such as:
 
-	•	Device type.
-	•	Application usage metrics (e.g., feature usage, time spent on the app).
+- Device type.
+- Application usage metrics (e.g., feature usage and time spent on the app).
 
 These data points are used only for improving the functionality and performance of our applications.
 
@@ -54,9 +56,9 @@ Our applications may integrate with third-party services (e.g., for analytics or
 
 You are in control of the personal information you provide to us. At any time, you have the right to:
 
-	•	Request access to your personal information.
-	•	Request corrections or updates to any information.
-	•	Request that your data be deleted from our systems.
+- Request access to your personal information.
+- Request corrections or updates to any information.
+- Request that your data be deleted from our systems.
 
 If you wish to make such a request, please contact us using the information below.
 
@@ -69,6 +71,5 @@ As we continue to improve our applications, we may update this Privacy Policy fr
 If you have any questions, concerns, or requests regarding this Privacy Policy or how we handle your personal information, please contact us at:
 
 Dave Holmes-Kinsella
-Email: [privacy@dhk.io](mailto:privacy@dhk.io]
 
-This updated privacy policy reflects your focus on building applications that help people in their daily lives, with an emphasis on minimal data collection, privacy, and user control. Feel free to adjust any specifics based on your application’s needs and legal compliance.
+Email: [privacy@dhk.io](mailto:privacy@dhk.io)
